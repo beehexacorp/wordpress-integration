@@ -13,6 +13,7 @@ Requires PHP: 7.4
 Author: Beehexa Team
 Author URI: https://www.beehexa.com/about/
 License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 Text Domain: hexasyncintegration
 */
 
