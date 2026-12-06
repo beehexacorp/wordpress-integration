@@ -12,7 +12,8 @@ Requires at least: 6.2
 Requires PHP: 7.4
 Author: Beehexa Team
 Author URI: https://www.beehexa.com/about/
-License: GPLv2 or later
+License: OSL-3.0
+License URI: https://opensource.org/license/osl-3-0-php
 Text Domain: hexasyncintegration
 */
 

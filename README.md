@@ -21,3 +21,7 @@ Part of Beehexa's open-source work:
 [HexaSync for WordPress on beehexa.com](https://www.beehexa.com/resources/open-source/wordpress-integration/)
 
 The full plugin description, changelog and licence are in [`readme.txt`](readme.txt) and [`LICENSE.txt`](LICENSE.txt).
+
+## License
+
+[Open Software License 3.0 (OSL-3.0)](LICENSE.txt).
