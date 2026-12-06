@@ -3,7 +3,8 @@ Contributors: beehexa
 Requires at least: 6.2
 Tested up to: 6.9
 Stable tag: 1.1.1
-License: GPLv2 or later
+License: OSL-3.0
+License URI: https://opensource.org/license/osl-3-0-php
 A SaaS Integration Platform that helps businesses automate their operations
 
 ## Description
